@@ -107,7 +107,7 @@ In this game, you manage your own coffee shop. Prepare drinks, serve customers.
 
 &#x20;   ```
 
-&#x20;   git clone https://github.com/USERNAME/REPOSITORY.git
+&#x20;   https://github.com/nMarco195/MarcoCoffeeShop
 
 &#x20;   ```
 
