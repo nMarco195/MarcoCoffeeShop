@@ -1,159 +1,61 @@
-
-
-\# ☕ Coffee Shop Simulator
-
-
+# ☕ Marco Coffee Shop
 
 A small single-player coffee shop simulation game developed with Unity. This project is a practical exercise to develop my skills and apply my knowledge of C#, Object-Oriented Programming (OOP), and Game Design.
 
+## About the Game
 
+In this game, you manage your own coffee shop. Prepare drinks, serve customers, and manage your shop as you build your business.
 
-\## 🎮 About the Game
+## Features
 
+- Interactive coffee shop environment
+- Customer interactions
+- Coffee preparation system
+- Inventory management
+- Shop upgrades
+- Day and night cycle
 
+## Built With
 
-In this game, you manage your own coffee shop. Prepare drinks, serve customers.
+- Unity
+- C#
+- Blender (3D Models)
+- Git & GitHub
 
+## Screenshots
 
-\## ✨ Features
+_Screenshots will be added here._
 
+<!-- Example:
+![Main Menu](Screenshots/main-menu.png)
+![Gameplay](Screenshots/gameplay.png)
+-->
 
+## Getting Started
 
-\-   Interactive coffee shop environment
+### Installation
 
-&#x20;   
+1. Download the latest release.
+2. Extract the downloaded files.
+3. Run `Coffee Shop Simulator.exe` to play.
 
-\-   Customer interactions
+## 🎯 Project Status
 
-&#x20;   
+**In Development**
 
-\-   Coffee preparation system
+This game is currently under development. New features and improvements may be added over time.
 
-&#x20;   
+## 👨‍💻 Developer
 
-\-   Inventory management
+Created by **nMarco195**.
 
-&#x20;   
+## License
 
-\-   Shop upgrades
+The game is provided for personal use only.  
+All rights reserved by the developer.
 
-&#x20;   
+The source code and original project files are not publicly available.
 
-\-   Day and night cycle
+## Tools
 
-&#x20;   
-
-
-
-\## 🛠️ Built With
-
-
-
-\-   Unity
-
-&#x20;   
-
-\-   C#
-
-&#x20;   
-
-\-   Blender (3D Models)
-
-&#x20;   
-
-\-   Git \& GitHub
-
-&#x20;   
-
-
-
-\## 📸 Screenshots
-
-
-
-\_Screenshots will be added here.\_
-
-
-
-<!-- Example: !\[Main Menu](Screenshots/main-menu.png) !\[Gameplay](Screenshots/gameplay.png) -->
-
-
-
-\## 🚀 Getting Started
-
-
-
-\### Requirements
-
-
-
-\-   Unity Hub
-
-&#x20;   
-
-\-   Unity Editor (specify your version)
-
-&#x20;   
-
-
-
-\### Installation
-
-
-
-1\.  Clone this repository:
-
-&#x20;   
-
-&#x20;   ```
-
-&#x20;   https://github.com/nMarco195/MarcoCoffeeShop
-
-&#x20;   ```
-
-&#x20;   
-
-2\.  Open Unity Hub.
-
-&#x20;   
-
-3\.  Select \*\*Add Project from Disk\*\*.
-
-&#x20;   
-
-4\.  Select the cloned project folder.
-
-&#x20;   
-
-5\.  Open the project and press Play.
-
-&#x20;   
-
-
-
-\## 🎯 Project Status
-
-
-
-\*\*In Development\*\* 🚧
-
-
-
-This game is currently under development. New features and improvements could be added over time.
-
-
-
-\## 👨‍💻 Developer
-
-
-
-Created by \*\*nMarco195\*\*.
-
-
-
-\## 📄 License
-
-
-
-This project is currently available for personal and educational purposes.
-
+- [Kenney](https://kenney.nl/)
